@@ -6,3 +6,8 @@ __pycache__/
 .env
 telegram_bot/tmp_audio/
 Synthesis_Log/
+
+# Dati e risultati locali (grandi, non vanno su GitHub)
+Data/
+Result*/
+Old/
